@@ -14,6 +14,6 @@ Right now I'm exploring basic programs and understanding how code works behind t
 - Slowly explore other languages
 
 ## 📫 Connect with Me
-- GitHub: https://github.com/your-praneetk24
+- GitHub: https://github.com/praneetk24
 
 Thanks for visiting my profile <3
