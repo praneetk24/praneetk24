@@ -1,16 +1,19 @@
-## Hi there 👋
+Hey! I'm Praneet Kaur
+I'm a beginner programmer learning C language and building my foundation in coding.  
+Right now I'm exploring basic programs and understanding how code works behind the scenes.
 
-<!--
-**praneetk24/praneetk24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌱 What I'm Learning
+- C fundamentals
+- Basic DSA concepts
+- Solving beginner-level problems
+- Writing simple programs and understanding how code works behind the scenes
 
-Here are some ideas to get you started:
+## 🎯 Goals
+- Build my first small C projects
+- Learn Git & GitHub
+- Slowly explore other languages
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with Me
+- GitHub: https://github.com/your-praneetk24
+
+Thanks for visiting my profile <3
